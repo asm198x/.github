@@ -12,10 +12,10 @@ single-binary assemblers and disassemblers for retro CPUs — peer to Code198x
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| [`asm198x/`](asm198x/) | `asm198x/asm198x` | **Flagship workspace.** The Rust workspace: the `isa` spec crate + the `asm198x` engine/CLI. Start here for assembler work; it has its own [`CLAUDE.md`](asm198x/CLAUDE.md) and `decisions/`. |
+| [`asm198x/`](asm198x/) | `asm198x/asm198x` | **Flagship workspace.** The Rust workspace: the `isa` spec crate + the `asm198x` engine/CLI, and the source of the user-facing book (`docs/book/`). Start here for assembler work; it has its own [`CLAUDE.md`](asm198x/CLAUDE.md) and `decisions/`. |
 | [`.github/`](.github/) | `asm198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
-| [`docs/`](docs/) | `asm198x/docs` | Documentation — the spec format, dialect references. |
-| [`asm198x.github.io/`](asm198x.github.io/) | `asm198x/asm198x.github.io` | Public site (Astro, GitHub Pages via Actions). House style mirrors the family sites. |
+| [`docs/`](docs/) | `asm198x/docs` | Standalone specs — Debug198x, the ISA spec format, per-dialect references. The user-facing **book** is not here: it lives in [`asm198x/docs/book/`](asm198x/docs/book/) so its generated parts fail the build that stales them. |
+| [`asm198x.github.io/`](asm198x.github.io/) | `asm198x/asm198x.github.io` | Public site (Astro, GitHub Pages via Actions). House style mirrors the family sites. Its workflow also builds the book from `asm198x/asm198x` and publishes it at `/docs/`. |
 
 ## Working here
 
