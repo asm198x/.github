@@ -1,18 +1,20 @@
 # Asm198x — org container
 
+> Read [`PRINCIPLES.md`](.github/PRINCIPLES.md) first.
+
 This folder is the org container for the **`asm198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
 Asm198x is the third sibling of the 198x family — a family of modern,
 single-binary assemblers and disassemblers for retro CPUs — peer to Code198x
 (curriculum) and Emu198x (emulator). See the umbrella context at
-[`../CLAUDE.md`](../CLAUDE.md) and the binding architecture decision at
+[`../AGENTS.md`](../AGENTS.md) and the binding architecture decision at
 [`../decisions/asm198x-and-shared-isa-spec.md`](../decisions/asm198x-and-shared-isa-spec.md).
 
 ## Repos in this org
 
 | Folder | GitHub repo | Role |
 |--------|-------------|------|
-| [`asm198x/`](asm198x/) | `asm198x/asm198x` | **Flagship workspace.** The Rust workspace: the `isa` spec crate + the `asm198x` engine/CLI, and the source of the user-facing book (`docs/book/`). Start here for assembler work; it has its own [`CLAUDE.md`](asm198x/CLAUDE.md) and `decisions/`. |
+| [`asm198x/`](asm198x/) | `asm198x/asm198x` | **Flagship workspace.** The Rust workspace: the `isa` spec crate + the `asm198x` engine/CLI, and the source of the user-facing book (`docs/book/`). Start here for assembler work; it has its own [`AGENTS.md`](asm198x/AGENTS.md) and `decisions/`. |
 | [`.github/`](.github/) | `asm198x/.github` | Org profile (`profile/README.md`) and shared community-health files. |
 | [`docs/`](docs/) | `asm198x/docs` | Standalone specs — Debug198x, the ISA spec format, per-dialect references. The user-facing **book** is not here: it lives in [`asm198x/docs/book/`](asm198x/docs/book/) so its generated parts fail the build that stales them. |
 | [`asm198x.github.io/`](asm198x.github.io/) | `asm198x/asm198x.github.io` | Public site (Astro, GitHub Pages via Actions). House style mirrors the family sites. Its workflow also builds the book from `asm198x/asm198x` and publishes it at `/docs/`. |
