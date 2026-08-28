@@ -12,3 +12,7 @@ The goal is one documented, cross-platform toolchain surface across machines whi
 ## Part of the 198x family
 
 Asm198x owns the executable instruction-encoding layer for the 198x family. It complements the curriculum, emulator, asset-catalogue, and build-tools projects by making assembly, disassembly, and debug metadata available through stable tooling.
+
+## Foundations
+
+Every project in the 198x family shares three documents: [why it exists](https://github.com/asm198x/.github/blob/main/MANIFESTO.md), [the principles it decides by](https://github.com/asm198x/.github/blob/main/PRINCIPLES.md), and [how it works on a subject](https://github.com/asm198x/.github/blob/main/PRACTICE.md).
