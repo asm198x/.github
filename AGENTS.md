@@ -4,7 +4,7 @@
 
 This folder is the org container for the **`asm198x` GitHub organisation**. It is not a Git repo; each child folder is an independent repo with its own remote. Commit inside the repo that owns the file.
 
-Asm198x is the third sibling of the 198x family — a family of modern,
+Asm198x is a sibling in the 198x family — a family of modern,
 single-binary assemblers and disassemblers for retro CPUs — peer to Code198x
 (curriculum) and Emu198x (emulator). See the umbrella context at
 [`../AGENTS.md`](../AGENTS.md) and the binding architecture decision at
