@@ -6,7 +6,7 @@ This folder is the org container for the **`asm198x` GitHub organisation**. It i
 
 Asm198x is a sibling in the 198x family — a family of modern,
 single-binary assemblers and disassemblers for retro CPUs — peer to Code198x
-(curriculum) and Emu198x (emulator). See the umbrella's project context (private; not part of this repository) and the binding architecture decision, the umbrella's decision *Asm198x is a third sibling, built on a shared declarative ISA-spec layer* (private).
+(curriculum) and Emu198x (emulator). See the 198x family's shared project context (private; not part of this repository) and the binding architecture decision, the 198x family's decision *Asm198x is a third sibling, built on a shared declarative ISA-spec layer* (private).
 
 ## Repos in this org
 
@@ -23,10 +23,10 @@ single-binary assemblers and disassemblers for retro CPUs — peer to Code198x
 
 - **Commit in the right subfolder.** Each repo is independent; `git status` from
   the container shows nothing (it isn't a repo).
-- **Cross-project decisions** live in the umbrella's decisions (private; not part of this repository);
+- **Cross-project decisions** live in the 198x family's decisions (private; not part of this repository);
   Asm198x-only decisions live in [`asm198x/decisions/`](asm198x/decisions/).
 - **Hardware facts** come from the project's private reference library, which is
   never cited by path; cite the published source by name (title, publisher or
-  author, year, page or section). The library is governed by the umbrella's
+  author, year, page or section). The library is governed by the 198x family's
   decision *Shared Hardware Reference Canon* (private; not part of this
   repository).
